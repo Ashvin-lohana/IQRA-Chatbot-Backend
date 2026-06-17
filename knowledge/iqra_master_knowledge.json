@@ -1,0 +1,275 @@
+{
+  "description": "IQRA University Knowledge Base - Direct Database Import",
+  "source": "iqra.edu.pk (official)",
+  "phone": "(021) 111 264 264",
+  "email": "info@iqra.edu.pk",
+  "total_chunks": 50,
+  "categories": [
+    "programs-business",
+    "fees",
+    "campuses",
+    "contact",
+    "student-life",
+    "programs-cs",
+    "academics",
+    "admissions",
+    "programs-other",
+    "examination-fyp",
+    "scholarships",
+    "university",
+    "transport-hostel",
+    "career-roadmap"
+  ],
+  "knowledge_chunks": [
+    {
+      "topic": "academics",
+      "title": "IQRA University Semester System and Academic Calendar",
+      "content": "IQRA University follows a semester-based academic system with 3 semesters per year. Fall Semester: August/September to December/January. Spring Semester: February to May/June. Summer Semester: June/July to August (optional, for makeup or extra courses). Academic Calendar is published by the Office of the Registrar at the start of each academic year. Key dates include: Semester start/end dates, Course registration deadlines, Fee payment deadlines, Mid-term exam week, Final exam week, Grade announcement, Convocation schedule. Academic calendar is available on iqra.edu.pk under the Registrar's Office section. Each semester is approximately 18 weeks including exams. Regular classes are held 5 days a week (Monday-Friday) with some Saturday classes depending on program."
+    },
+    {
+      "topic": "academics",
+      "title": "IQRA University GPA and CGPA Grading System",
+      "content": "IQRA University uses a 4.0 GPA scale. Grade breakdown: A+ and A = 4.0 grade points (85-100%). A- = 3.7 (80-84%). B+ = 3.3 (75-79%). B = 3.0 (70-74%). B- = 2.7 (65-69%). C+ = 2.3 (60-64%). C = 2.0 (55-59%). C- = 1.7 (50-54%). D = 1.0 (45-49%). F = 0.0 (below 45%). W = Withdrawal (no grade points, not counted in CGPA). I = Incomplete (temporary, must clear within 4 weeks). Minimum CGPA to graduate: 2.0. If CGPA falls below 2.0, student is placed on Academic Probation. Two consecutive probation semesters may result in termination. Students can repeat courses to improve CGPA. Only the higher grade is counted in CGPA calculations."
+    },
+    {
+      "topic": "academics",
+      "title": "IQRA University Attendance Policy and Academic Integrity",
+      "content": "Attendance Policy: Minimum 75% attendance is required per course per semester. If attendance falls below 75%, the student receives a DF (Debarred from Final) grade. DF means the student cannot appear in the final exam for that course and automatically fails it. Medical leaves require a medical certificate from a registered MBBS doctor. Medical certificate must be submitted within 3 days of absence. Course Withdrawal: Students can withdraw (W) from a course before the withdrawal deadline. W does not affect CGPA but appears on transcript. Academic Integrity: Plagiarism is strictly prohibited. Assignments are checked via Turnitin. First offence: Zero marks in the assignment/exam. Second offence: F grade in the course. Third offence: Disciplinary action. Cheating in exams: Zero marks + possible suspension."
+    },
+    {
+      "topic": "academics",
+      "title": "IQRA University Course Registration and Student Portal",
+      "content": "Student Portal: portal.iqra.edu.pk is the central system for all academic and financial services. Services available on portal: Course registration each semester, Fee challan generation and payment, Attendance checking, Mid-term and final result viewing, Transcript download, Course withdrawal, Schedule viewing, Exam timetable. Course Registration: Opens 2-3 weeks before each semester starts. Students choose courses based on their program plan. Pre-requisites must be satisfied before registering advanced courses. Maximum 18-21 credit hours per semester for regular students. Minimum 9 credit hours per semester to be considered a full-time student. Students on probation may have credit hour restrictions. Add/drop period: First 2 weeks of semester for course changes without penalty."
+    },
+    {
+      "topic": "academics",
+      "title": "IQRA University Graduation Requirements and Degree Completion",
+      "content": "Graduation Requirements for BS programs at IQRA University: Complete all program-required credit hours (130-136 for BS, 175 for Pharm-D, 180 for B.Arch). Minimum CGPA 2.0 at time of graduation. No outstanding fee dues. Complete mandatory internship (6-8 weeks minimum for most programs). Complete Final Year Project (FYP) and pass FYP defense. Clear all courses with no pending F grades. Return library books and clear all fines. Submit clearance form from all offices (Finance, Library, IT, Student Affairs). Apply for degree at the Registrar's Office. Convocation: Held annually. Degrees are officially awarded at the convocation ceremony. Provisional degree/result card can be obtained before convocation for employment/further study purposes. Transcript verification: The Registrar's Office issues official transcripts. Degree verification for employers is available through the university portal."
+    },
+    {
+      "topic": "admissions",
+      "title": "IQRA University Admission Process Step by Step",
+      "content": "IQRA University admissions for Spring 2026 are now open. How to apply: Step 1: Visit the IQRA Admission Hub at iqra.edu.pk or the Admissions Portal. Step 2: Fill out the online application form and select your desired program and campus. Step 3: Appear in the IQRA Entry Test (IET) or submit valid SAT-I / NTS-NAT / HAT-Undergraduate scores. Step 4: Attend interview if shortlisted. Step 5: Check merit list on the admissions portal. Step 6: Pay the fee within the deadline to confirm your seat. Admission seasons: Fall (July-August intake for September start) and Spring (December-January intake for February start). For queries: Phone (021) 111 264 264 or email info@iqra.edu.pk."
+    },
+    {
+      "topic": "admissions",
+      "title": "IQRA University Eligibility Criteria for All Programs",
+      "content": "Minimum eligibility for most bachelor's programs at IQRA University is 45% marks in HSSC (FSc/ICS/ICom/FA) or equivalent. Note: Some competitive programs like Engineering, CS, and Health Sciences may require higher percentages. A-Level students must obtain IBCC (Inter Board Committee of Chairmen) equivalence certificate before applying. O/A Level students: Equivalence from IBCC is mandatory. For postgraduate programs (MS/MBA): A bachelor's degree with minimum 2.0 CGPA or 45% marks from an HEC-recognized university. For PhD: MS/MPhil degree with minimum 3.0 CGPA or 60% marks. Transfer students: Must have completed at least one semester at another HEC-recognized university. International students: Welcome to apply; contact the International Office at IQRA."
+    },
+    {
+      "topic": "admissions",
+      "title": "Required Documents for IQRA University Admission",
+      "content": "Documents required for IQRA University admission: 1. Matric (SSC) certificate and mark sheet (original + copies). 2. Intermediate (HSSC) certificate and mark sheet (original + copies). 3. CNIC / B-Form (original + copies). 4. 4 recent passport size photographs. 5. Domicile certificate. 6. Character certificate from last institution. 7. IBCC equivalence certificate (for A/O-Level students). 8. Entry test result (IET / SAT / NTS). 9. Migration certificate (for students from other universities). 10. Any relevant scholarship documents if applicable. All original documents are verified at the time of enrollment. Photocopies must be attested by a gazetted officer."
+    },
+    {
+      "topic": "admissions",
+      "title": "IQRA University Entry Test, Transfer, and International Admissions",
+      "content": "IQRA Entry Test (IET): Written test covering English, Mathematics, and IQ/General Knowledge. Duration 90 minutes. Held at IQRA campuses. Alternative scores: SAT-I (College Board), NTS-NAT, or HAT-Undergraduate are accepted. Transfer Admissions: Students from other HEC-recognized universities can apply for credit transfer. The Credit Transfer Committee reviews previous courses and syllabus. Apply at the Registrar's Office with a transfer letter, transcript, and course outlines. International Students: IQRA University welcomes international students. Contact the International Office for visa support, scholarship options, and program selection. International student scholarships are available. Contact: international@iqra.edu.pk or info@iqra.edu.pk. Hafiz-e-Quran quota: Students who have memorized the Holy Quran get special consideration in merit with additional marks."
+    },
+    {
+      "topic": "campuses",
+      "title": "IQRA University Main Campus - Defence View Karachi",
+      "content": "Main Campus Karachi: Address: Shaheed-e-Millat Road, Phase 2, Defence View Housing Society, Karachi. This is the largest and oldest IQRA campus. Facilities: All faculties available (CS, Business, Health, Architecture, Media, Engineering). Advanced computer labs with latest hardware. High-speed fiber internet (campus-wide Wi-Fi). Central library with 50,000+ books and digital database access (IEEE, Springer, JSTOR). Multiple cafeterias and food courts. Prayer rooms (separate for men and women). Parking for 1000+ vehicles. Sports ground (cricket, football, basketball). Student Affairs and CDC offices. Finance and Registrar's Office. Convocation Hall. Contact Main Campus: Phone (021) 111 264 264. Best for: All CS/IT programs, Business, Architecture. Preferred campus for international students."
+    },
+    {
+      "topic": "campuses",
+      "title": "IQRA University Gulshan Campus and North Karachi Campus",
+      "content": "Gulshan Campus Karachi: Address: 4B, Block 7, Gulshan-e-Iqbal, Karachi. Offers selected programs in Business, Social Sciences, and Computer Science. Convenient for students from Gulshan, PECHS, Korangi, Malir areas. Facilities: Computer labs, library, cafeteria, prayer rooms, student lounge. North Karachi Campus (IU NC): Address: Plot No. 204-205, Sector 7B/1, North Karachi Town, Karachi. Home to: Health Sciences faculty (Physical Therapy, Nursing, Psychology), Pharmacy (Pharm-D), Media Studies, and Engineering programs. Host of FLIMORA (annual short film competition) and IQRA International Health Conference 2026. Facilities: Simulation labs for health programs, pharmacy labs, media studios, recording rooms, engineering labs. Convenient for students from North Karachi, Orangi, Banaras, Liaquatabad areas."
+    },
+    {
+      "topic": "campuses",
+      "title": "IQRA University M9 Campus, Airport Campus and Hyderabad Campus",
+      "content": "M9 Campus Karachi: Address: Sector 8B, Scheme-33, Deh Songal Tappu Gujro, East Karachi (Super Highway M9). Modern large campus. Offers CS, Engineering, and Business programs. Large sports facilities. Suitable for students from Scheme-33, Malir Cantonment, Landhi areas. Airport Campus Karachi: Address: Gulshan-e-Amna, Faisal Cantonment, Karachi. Near Karachi Airport. Convenient for DHA, Clifton, Saddar, PECHS students. Offers selected programs. Hyderabad Campus: Address: Plot A-26, Off Main Autobahn Road, Hyderabad, Sindh. Serves students from Hyderabad, Jamshoro, interior Sindh. BS programs available in Computer Science, Business, and Social Sciences. Contact Hyderabad Campus via main number: (021) 111 264 264."
+    },
+    {
+      "topic": "campuses",
+      "title": "IQRA University Islamabad Campus and Chak Shahzad Campus",
+      "content": "Islamabad Campus: Address: No. 5 Sector, Islamabad (Blue Area / F-Sector zone). Serves students from Islamabad and Rawalpindi. Offers CS, Business, and Management programs. Chak Shahzad Campus Islamabad: Located in Chak Shahzad area, Islamabad. Newer campus with modern facilities. Offers programs in Computer Science, Business, and Social Sciences. Both Islamabad campuses serve students from the twin cities. Students from Islamabad can call the main helpline (021) 111 264 264 or email info@iqra.edu.pk for campus-specific information. Islamabad campus is ideal for students wanting IQRA degree while staying in Islamabad. Admission process is the same for all campuses."
+    },
+    {
+      "topic": "campuses",
+      "title": "IQRA University Campus Facilities and Student Services",
+      "content": "All IQRA University campuses provide: Academic: Computer labs with latest hardware, Engineering labs, Science labs, Media studios, Language labs, Architecture studios. Library: Physical library with 50,000+ books, Digital library (IEEE Xplore, Springer Link, JSTOR, HEC Digital Library, Google Scholar). Learning Management System (LMS) for online course materials. Student Services: Student Affairs Office, Career Development Center (CDC), Financial Aid Office, Registrar Office, Medical Room/First Aid, ATMs, Photocopy/Printing shops, Canteen/Cafeteria. Sports: Cricket ground, football field, basketball court, table tennis, indoor games room. Annual sports week organized each semester. Student Societies: 20+ active societies including GDSC (Google Developer Student Club), CS Society, Business Club, Debating Society, Literary Club, Photography Club, Drama Club, Nature Club, Women Empowerment Club."
+    },
+    {
+      "topic": "career-roadmap",
+      "title": "CS and IT Career Roadmap for IQRA University Students",
+      "content": "Recommended learning roadmap for BSCS/BSSE/BSAI students at IQRA University: Year 1: Master C++ or Python. Practice on HackerRank/LeetCode. Learn Git and GitHub basics. Build at least 1 small project. Year 2: Learn Data Structures & Algorithms (DSA). Study OOP deeply. Start web development (HTML, CSS, JavaScript, React). Learn SQL databases. Attend 1-2 student society events. Year 3: Choose specialization (AI, Web, Mobile, Cybersecurity, Data Science). Complete at least 1 internship. Start building portfolio GitHub. Learn cloud basics (AWS, Google Cloud). Prepare resume with CDC help. Year 4: Finalize FYP - make it industry-relevant. Attend IQRA CDC Job Fair. Apply for campus placements. Network with seniors and alumni. Prepare for technical interviews (LeetCode, Pramp, MockAI). Key certifications recommended: Google Cloud, AWS, Microsoft Azure, Meta Front-End Developer Certificate, IBM Data Science."
+    },
+    {
+      "topic": "career-roadmap",
+      "title": "AI and Machine Learning Roadmap for IQRA AI/CS Students",
+      "content": "For BSAI and AI-focused BSCS students at IQRA University: Foundation (Year 1-2): Python programming (NumPy, Pandas, Matplotlib). Linear Algebra and Statistics (from IQRA courses). Machine Learning basics (scikit-learn, regression, classification, clustering). Intermediate (Year 2-3): Deep Learning with TensorFlow or PyTorch. Neural networks, CNNs, RNNs, Transformers. Natural Language Processing (NLP). Computer Vision with OpenCV. Advanced (Year 3-4): Large Language Models (LLMs), fine-tuning, RAG systems. MLOps and model deployment (Docker, FastAPI, Hugging Face). Capstone AI FYP project. Join GDSC at IQRA for Google AI workshops and certifications. Recommended free resources: Coursera (Andrew Ng ML course), fast.ai, Kaggle competitions, arXiv papers. Career paths: ML Engineer, Data Scientist, AI Research, NLP Engineer, Computer Vision Engineer."
+    },
+    {
+      "topic": "career-roadmap",
+      "title": "Top Companies Hiring IQRA Graduates and Alumni Network",
+      "content": "IQRA University alumni (50,000+ graduates) work at leading organizations. Top hiring companies for IQRA CS/IT graduates: Technology: Systems Limited, NetSol Technologies, 10Pearls, Arbisoft, VentureDive, Techlogix, Devsinc, Avanza Solutions, TPL Trakker, Inbox Business Technologies. Telecom: Jazz (Veon), Telenor Pakistan, PTCL, Zong (China Mobile). Banking/Finance: HBL, MCB, Meezan Bank, Allied Bank, JS Bank, Faysal Bank, State Bank of Pakistan. Multinationals: Unilever Pakistan, P&G Pakistan, Nestle Pakistan, IBM, Oracle. E-commerce: Daraz, Foodpanda (Delivery Hero), Careem/Uber. Startups: Safepay, Bookme, Bykea, Airlift (alumni), Sarmayacar-backed startups. Government: NADRA, FBR, PEMRA (IT departments). IQRA Alumni Network: Active on LinkedIn. Alumni often return for guest lectures, hiring, and mentoring current students."
+    },
+    {
+      "topic": "contact",
+      "title": "IQRA University Main Contact Information and Official Links",
+      "content": "IQRA University Official Contact: Phone: (021) 111 264 264 (main helpline, all campuses). Email: info@iqra.edu.pk. Website: iqra.edu.pk. Admissions Portal: iqra.edu.pk/admissions. Student Portal: portal.iqra.edu.pk. Campus addresses: Main Campus: Shaheed-e-Millat Road, Phase 2, Defence View, Karachi. Gulshan Campus: 4B, Block 7, Gulshan-e-Iqbal, Karachi. North Campus: Plot 204-205, Sector 7B/1, North Karachi Town, Karachi. Airport Campus: Gulshan-e-Amna, Faisal Cantonment, Karachi. M9 Campus: Sector 8B, Scheme-33, Super Highway, Karachi. Hyderabad Campus: Plot A-26, Off Main Autobahn Road, Hyderabad. Islamabad Campus: No. 5 Sector, Islamabad. Chak Shahzad Campus: Chak Shahzad, Islamabad. Office hours: Monday to Saturday, 9:00 AM to 5:00 PM. Extended hours during admission season."
+    },
+    {
+      "topic": "contact",
+      "title": "IQRA University Department and Office Contacts",
+      "content": "Key department contacts at IQRA University: Admissions Office: admissions@iqra.edu.pk | (021) 111 264 264 (ext. Admissions). Registrar's Office: registrar@iqra.edu.pk. Finance Department: finance@iqra.edu.pk. IT Department / Student Portal issues: it@iqra.edu.pk. Library: library@iqra.edu.pk. Career Development Center (CDC): cdc@iqra.edu.pk. International Office: international@iqra.edu.pk. Financial Aid / Scholarships: financialaid@iqra.edu.pk. Student Affairs: studentaffairs@iqra.edu.pk. Transport Department: transport@iqra.edu.pk. IU ORIC (Research): oric@iqra.edu.pk. For all general queries: info@iqra.edu.pk or call (021) 111 264 264. Social media: IQRA University is active on Facebook, Instagram, LinkedIn, and YouTube under @IQRAUniversity."
+    },
+    {
+      "topic": "examination-fyp",
+      "title": "IQRA University Examination System and Assessment Policy",
+      "content": "IQRA University assessment structure per course: Quizzes: 10% (usually 4-6 quizzes, best counted). Assignments: 10% (lab reports, written assignments, projects). Mid-Term Exam: 30% (held around Week 8-9 of semester). Final Exam: 50% (held in the last 2 weeks of semester). Note: Some courses have different weightings - check course outline. Laboratory courses have separate lab marks. Project-based courses may replace exams with projects. Exam Rules: IQRA ID card must be carried to every exam. Mobile phones strictly prohibited inside exam halls. Late entry allowed within 30 minutes of exam start. After 30 minutes, entry may be refused at examiner's discretion. Copying or using unauthorized material: Zero in that exam paper and possible F grade in course. Exam center rules are strictly enforced."
+    },
+    {
+      "topic": "examination-fyp",
+      "title": "IQRA University Final Year Project (FYP) Complete Guide",
+      "content": "FYP (Final Year Project) is compulsory for all BS students at IQRA University. Structure: FYP-I (1 semester): Project proposal, literature review, system design, supervisor selection. FYP-II (1 semester): Development, testing, deployment, report writing, final defense. Team Size: 2-4 students per project (individual FYP requires prior approval). Supervisor: Assigned from the department faculty. Students can request preferred supervisor. Process: Step 1: Submit project proposal (title, objectives, scope, methodology). Step 2: Proposal approval by FYP committee. Step 3: Regular meetings with supervisor (weekly). Step 4: Mid-semester progress review. Step 5: Final presentation before a panel of 3 faculty members + external examiner. Step 6: Submit final report and code/deliverables. Evaluation: Supervisor evaluation 40%, Committee review 60%. Report must be plagiarism-free (Turnitin). IQRA also organizes IEEEP FYP Seminar where students can present at an external platform."
+    },
+    {
+      "topic": "examination-fyp",
+      "title": "IQRA University Academic Integrity, Probation and Withdrawal Policies",
+      "content": "Academic Probation: A student is placed on probation if CGPA falls below 2.0. Probation students must raise their CGPA to 2.0 within 2 consecutive semesters. During probation, students may be restricted to 12 credit hours per semester. Continued probation beyond 2 semesters may result in academic termination. Course Repeat Policy: F grade courses must be repeated. Improved grade replaces F in CGPA but both grades appear on transcript. Maximum 3 attempts per course. After 3 attempts, student may be required to change program or withdraw. Migration/Transfer: Students can migrate to another campus within IQRA after completing 1 year. Apply to Registrar with valid reason. Credit transfer between campuses is automatic. Transfer from external university: Credit Transfer Committee reviews on case-by-case basis."
+    },
+    {
+      "topic": "fees",
+      "title": "IQRA University Fee Structure for All Programs",
+      "content": "IQRA University approximate per-semester tuition fees (2025-26 estimated; verify with Finance Department for exact current rates): BS Computer Science (BSCS): PKR 95,000-115,000 per semester. BS Software Engineering (BSSE): PKR 95,000-115,000. BS Artificial Intelligence (BSAI): PKR 95,000-115,000. BS Information Technology (BSIT): PKR 85,000-100,000. BS Cybersecurity: PKR 95,000-110,000. BBA: PKR 75,000-90,000. BS Business (Accounting/Finance/Economics): PKR 70,000-85,000. MBA: PKR 90,000-120,000. BS Media Studies: PKR 65,000-80,000. BS Psychology: PKR 60,000-75,000. Pharm-D: PKR 120,000-150,000. BS Physical Therapy: PKR 90,000-110,000. BS Architecture: PKR 80,000-100,000. Additional charges per semester: Admission (one-time): ~PKR 15,000-25,000. Library fee: ~PKR 2,000-3,000. IT fee: ~PKR 2,000-5,000. Student Activity Fund, Examination fee, Lab charges vary by program."
+    },
+    {
+      "topic": "fees",
+      "title": "IQRA University Fee Payment Policy and Installment Plan",
+      "content": "IQRA University fee payment rules: Fee challan is generated through the Student Portal (portal.iqra.edu.pk) or Finance Department before each semester. Fee must be cleared before course registration opens. Accepted payment methods: MCB Bank challan, JazzCash, EasyPaisa, Meezan Bank, UBL, Allied Bank. Online payment available through Student Portal. Late payment: A fine is charged for each day of delay. Installment Plan: Available for financial hardship cases. Students can apply at the Finance Department for 2-3 installment options per semester. Installment fee may apply. Interest-free loan options are also available for deserving students (contact Financial Aid Office). Fee must be paid even if exams are not given in that semester (unless formal semester freeze/withdrawal)."
+    },
+    {
+      "topic": "fees",
+      "title": "IQRA University Fee Refund Policy and Semester Freeze",
+      "content": "IQRA University fee refund policy: Full refund (100%): If withdrawal is submitted within the first 2 weeks of semester start. 50% refund: If withdrawal is submitted in weeks 3-4 of semester. No refund: After week 4 of the semester. Admission fee (one-time): Non-refundable in all cases. Semester Freeze: A student can freeze a semester due to medical or personal reasons. Apply to the Registrar's Office with supporting documents. A freeze preserves your seat for the next semester. No academic penalty for a frozen semester. Maximum 2 consecutive semesters can be frozen. Fee paid for a frozen semester is usually adjusted to the next semester."
+    },
+    {
+      "topic": "programs-business",
+      "title": "BBA and Undergraduate Business Programs at IQRA",
+      "content": "BBA (Bachelor of Business Administration) at IQRA University: 3.5-year program (7 semesters, 130 credit hours) or 4-year program (8 semesters). Available at all major campuses. Core subjects: Principles of Management, Financial Accounting, Business Mathematics, Microeconomics, Macroeconomics, Business Communication, Human Resource Management, Marketing Management, Financial Management, Business Law, Organizational Behavior, Strategic Management. Specialization tracks (choose in Year 3): Finance, Marketing, HRM, Supply Chain Management, Entrepreneurship. BS Accounting & Finance: 4-year program focused on professional accounting, finance, and taxation. Preparation for ACCA, CA, and CFA professional certifications. BS Economics: 4-year program covering econometrics, economic policy, development economics, and financial markets. Minimum eligibility for BBA: 45% in Intermediate (any group). Commerce students get priority."
+    },
+    {
+      "topic": "programs-business",
+      "title": "MBA Programs at IQRA University",
+      "content": "MBA (Master of Business Administration) at IQRA University: Available in two formats. 1.5-year MBA (3 semesters, 36 credit hours): For BBA graduates with 2.5+ CGPA. Accelerated program for quick entry into management roles. 2-year MBA (4 semesters, 48 credit hours): For non-BBA graduates (engineers, doctors, science graduates). Core MBA courses: Managerial Accounting, Corporate Finance, Marketing Strategy, Operations Management, Business Analytics, Leadership, Entrepreneurship, Business Ethics. MBA Specializations: Finance, Marketing, HRM, Supply Chain, Information Systems, Healthcare Management, Islamic Finance. Evening classes available for working professionals. Admission requirements: Bachelor's degree from HEC-recognized university + MBA entry test (MAT/GAT or IQRA MBA test). Interview required."
+    },
+    {
+      "topic": "programs-business",
+      "title": "MS and PhD Management Sciences at IQRA University",
+      "content": "MS Management Sciences at IQRA: 2-year (4-semester) postgraduate program. 30 credit hours (24 coursework + 6 thesis or 30 coursework-only). Research areas: Leadership, Finance, Marketing, HRM, Entrepreneurship. Requires MBA or equivalent with 2.0+ CGPA. PhD Management Sciences: 3-5 year research degree. Admission requires MS/MBA with 3.0+ CGPA. Supervised research dissertation required. PhD candidates must publish in HEC-recognized journals. MS Accounting & Finance: Advanced program for CA, ACCA, CPA, and professional accountants. MS subjects include Advanced Auditing, Tax Planning, Corporate Governance, Financial Risk Management. Evening and weekend classes available for working professionals in MS programs."
+    },
+    {
+      "topic": "programs-cs",
+      "title": "BS Computer Science (BSCS) - Program Overview and Curriculum",
+      "content": "BS Computer Science (BSCS) at IQRA University is a 4-year (8-semester) HEC and PEC-recognized program. Total credit hours: 130-136. Core curriculum includes: Year 1: Programming Fundamentals (C++/Python), Introduction to Computing, Calculus, Discrete Mathematics, Digital Logic Design. Year 2: Data Structures & Algorithms, Object-Oriented Programming, Database Systems, Computer Organization & Architecture, Linear Algebra, Probability & Statistics. Year 3: Operating Systems, Computer Networks, Software Engineering, Web Development, Theory of Automata, Electives begin (AI, ML, Cybersecurity, etc.). Year 4: Final Year Project (FYP I & II), Advanced electives, Professional Ethics, Research Methods, Internship. Elective tracks available: Artificial Intelligence, Data Science, Cybersecurity, Web/Mobile Development, Game Development. Graduates can work as: Software Engineer, Data Analyst, AI Engineer, Web Developer, System Administrator, and more."
+    },
+    {
+      "topic": "programs-cs",
+      "title": "BS Software Engineering (BSSE) and BS AI - Curriculum",
+      "content": "BS Software Engineering (BSSE) at IQRA is a 4-year program focused on software development processes, project management, and quality assurance. Core subjects: Software Requirements Engineering, Software Design & Architecture, Software Project Management, Software Quality Assurance, Agile Development, DevOps, Cloud Computing, Mobile Application Development. BS Artificial Intelligence (BSAI) is a dedicated 4-year AI program. Core subjects: Machine Learning, Deep Learning, Neural Networks, Natural Language Processing (NLP), Computer Vision, AI Ethics, Big Data Analytics, Robotics, Reinforcement Learning, AI for Healthcare. Both programs require FYP in Year 4. BSSE graduates work in product companies, IT consultancies, and startups. BSAI graduates work in AI research labs, fintech, health tech, and data science roles."
+    },
+    {
+      "topic": "programs-cs",
+      "title": "BS Information Technology, BS Cybersecurity, MS and PhD CS Programs",
+      "content": "BS Information Technology (BSIT): 4-year program. Focus on network administration, IT project management, ERP systems, database administration, system analysis. Suitable for IT support, network, and systems roles. BS Cybersecurity: 4-year program. Core subjects: Network Security, Ethical Hacking, Cryptography, Digital Forensics, Malware Analysis, Penetration Testing, Security Operations. Excellent for government, banking, and defense sector careers. MS Computer Science: 2-year postgraduate program. 30 credit hours (24 course + 6 thesis OR 30 coursework). Specializations in AI, Data Science, Software Engineering. Requires BS/BCS with 2.0+ CGPA. PhD Computer Science: 3-5 year research degree. 18 credit hours coursework + dissertation. Requires MS/MPhil with 3.0+ CGPA. Research areas: AI, ML, Cybersecurity, IoT, Bioinformatics."
+    },
+    {
+      "topic": "programs-cs",
+      "title": "BSCS Admission Test Pattern and Entry Requirements",
+      "content": "IQRA Entry Test (IET) for BSCS/BSSE/BSAI/BSIT/Cybersecurity: The test is 90 minutes and covers three sections. Section 1 - English (30 marks): Grammar, vocabulary, reading comprehension, writing. Section 2 - Mathematics (40 marks): Algebra, calculus, logarithms, sequences, trigonometry, coordinate geometry. Section 3 - IQ / Analytical Reasoning (30 marks): Logical puzzles, pattern recognition, numerical reasoning. Minimum passing score: 50% overall. Merit formula: (IET score x 50%) + (Intermediate marks x 50%). Students with FSc Pre-Engineering or ICS (Computer Science) background get preference in BSCS. A-level students must have Physics, Math, or Computer Science subjects. Minimum eligibility: 45% in Intermediate or equivalent. SAT-I score of 1000+ or NTS-NAT score of 50+ can replace IET."
+    },
+    {
+      "topic": "programs-cs",
+      "title": "BSCS Career Outcomes and Industry Partnerships",
+      "content": "BSCS graduates from IQRA University work at leading companies including: Systems Limited, NetSol Technologies, 10Pearls, Arbisoft, VentureDive, IBM Pakistan, TRG Pakistan, Inbox Business Technologies, Habib Bank, Allied Bank, Unilever, P&G, PTCL, Jazz/Warid, Telenor, government IT departments, startups, and international companies (after migration). Average starting salary for BSCS graduates: PKR 60,000-120,000/month for fresh graduates in 2024-2025. IQRA Career Development Center (CDC) runs campus recruitment drives where 100+ companies visit annually. Top companies hiring IQRA CS graduates include tech companies, banks (for IT roles), telecom, and consulting firms. Students can also apply for international opportunities after degree completion."
+    },
+    {
+      "topic": "programs-other",
+      "title": "Health Sciences and Pharmacy Programs at IQRA University",
+      "content": "IQRA Faculty of Health Sciences offers: BS Physical Therapy (DPT) - 5-year program. BS Nursing - 4-year program, recognized by Pakistan Nursing Council (PNC). BS Psychology - 4-year program covering clinical, organizational, and educational psychology. BS Human Nutrition & Dietetics - 4-year program covering food science, clinical nutrition, sports nutrition. Faculty of Pharmacy: Doctor of Pharmacy (Pharm-D) - 5-year professional degree recognized by Pharmacy Council of Pakistan. Core subjects: Pharmacology, Pharmaceutics, Clinical Pharmacy, Drug Design. IQRA International Conference 2026 on Health Professions & Pharmacy Innovation was held at North Karachi Campus (IU NC). Health sciences programs have their own labs, simulation rooms, and clinical training arrangements."
+    },
+    {
+      "topic": "programs-other",
+      "title": "Architecture, Design, Engineering and Other Programs",
+      "content": "Architecture at IQRA: Bachelor of Architecture (B.Arch) - 5-year program recognized by Pakistan Council of Architects and Town Planners (PCATP). BS Interior Design - 4-year program. BS Textile Design - 4-year program. Portfolio submission required for Architecture and Design admissions. Engineering at IQRA: BS Electrical Engineering (BSEE) - 4-year PEC-recognized program. BS Civil Engineering - available at selected campuses. Engineering programs include labs for circuits, digital systems, and more. Other programs at IQRA: BS Education (Early Childhood to Secondary level). BS English Literature. BS Islamic Studies. BS Political Science. BS International Relations. MS Education program for teachers and school administrators."
+    },
+    {
+      "topic": "programs-other",
+      "title": "Media Sciences, Education, and Social Science Programs",
+      "content": "BS Media Studies at IQRA University: 4-year program. Previously known as BS Mass Communication. Core subjects: Broadcast Journalism, Print Media, Digital Media, Public Relations, Advertising, Media Law & Ethics, Documentary Making, Film Studies, Social Media Management. FLIMORA (annual short film festival) is organized for Media Studies students at North Karachi Campus. BS Education: For those wanting to enter teaching profession. Core subjects: Curriculum Development, Pedagogy, Educational Psychology, Teaching Practice (School Practicum). Graduates can work as teachers, curriculum developers, educational consultants. BS English Literature: Covers British, American, Pakistani, and World literature, linguistics, creative writing. Graduates go into teaching, journalism, content creation, and NGO sectors."
+    },
+    {
+      "topic": "scholarships",
+      "title": "IQRA University Merit and Sibling Scholarships",
+      "content": "IQRA University offers multiple scholarships: 1. Merit Scholarship: Awarded to students with high academic performance (85%+ in Intermediate). May cover 25%-100% of tuition fee. Must maintain CGPA 3.5+ each semester to continue the scholarship. 2. Sibling Scholarship: If two or more siblings are enrolled at IQRA simultaneously, they get a fee discount. Usually 10-25% reduction for the second sibling. Apply at the Financial Aid Office with proof of sibling enrollment. 3. Faculty/Staff Scholarship: Children and spouses of IQRA University faculty and staff get tuition fee concession. Usually 50-100% depending on staff grade. 4. International Student Scholarship: Merit-based scholarships available for international students. Contact the International Office for eligibility and details."
+    },
+    {
+      "topic": "scholarships",
+      "title": "IQRA University Need-Based and Government Scholarships",
+      "content": "Need-Based Scholarship: For financially deserving students. Requires income proof, family income certificate, utility bills, and bank statement. The Financial Aid Committee reviews and decides the percentage of fee waiver. Apply at the start of each semester at the Financial Aid Office. Financial Assistance and Interest-Free Loans: IQRA provides interest-free loan support for students who cannot afford full fees. Apply through the Financial Aid Office with income documents. Government and External Scholarships accepted at IQRA: HEC Need-Based Scholarship (apply at HEC portal), Prime Minister's Laptop/Fee Reimbursement Scheme, PEEF (Punjab Educational Endowment Fund) for Punjab students, Sindh Endowment Fund for Sindh students, Ehsaas Undergraduate Scholarship Program, KPK and Balochistan provincial scholarships."
+    },
+    {
+      "topic": "scholarships",
+      "title": "Scholarship Continuation Criteria and Application Process",
+      "content": "Scholarship continuation criteria at IQRA University: Merit scholarships require minimum CGPA 3.5 each semester. Need-based scholarships are reviewed every semester based on continued financial need. No F grade in any course during the semester (F grade may suspend scholarship). Full attendance requirement (75%+) must be maintained. No disciplinary action or probation. How to apply for scholarship: Visit Financial Aid Office at your campus with complete documents. Submit filled scholarship application form. Attach income proof, mark sheets, and photographs. Committee meets every semester and announces results within 2-4 weeks. Students on probation or with active disciplinary cases are not eligible. Student Exchange Program: IQRA also offers international exchange opportunities. Merit-based selection. Contact the International Office. Exchange partnerships with universities in Turkey, China, UK, and other countries."
+    },
+    {
+      "topic": "student-life",
+      "title": "IQRA University Campus Facilities, Labs and Digital Resources",
+      "content": "Computer Labs: All CS/IT campuses have state-of-the-art computer labs with Core i5-i7 machines, dual monitors, licensed software (MS Office, Adobe Suite, Visual Studio, MATLAB, Cisco Packet Tracer, etc.). 24-hour lab access for enrolled students at some campuses. Library: Physical books 50,000+, Journals, Research papers. Digital Library Access: HEC Digital Library (free for all IQRA students), IEEE Xplore (engineering & CS papers), Springer Link, JSTOR, ScienceDirect, Google Scholar, ACM Digital Library. Library ID card issued at enrollment. Library hours: Monday-Saturday 9 AM to 8 PM. Online resources accessible remotely via student portal credentials. Learning Management System (LMS): IQRA uses an online LMS for lecture slides, assignments, quizzes, and announcements. LMS access via student portal."
+    },
+    {
+      "topic": "student-life",
+      "title": "IQRA University Student Societies, Events and Sports",
+      "content": "Active student societies at IQRA University: GDSC (Google Developer Student Club): Coding workshops, hackathons, Google certifications. CS Society: Programming contests, tech talks, industry visits. Business Club: Case competitions, entrepreneurship events, guest speaker sessions. Debating Society: Debates, public speaking, Model UN competitions. Literary Society: Book clubs, writing contests, Urdu/English poetry events. Drama & Theater Club: Annual drama productions. Photography & Film Club: Photo walks, exhibition, FLIMORA film festival support. Sports Society: Annual sports week (cricket, football, basketball tournaments). Nature Club: Environmental awareness campaigns. Women Empowerment Club: Events for female students. Annual Events at IQRA: Freshers' Welcome (every semester), IQRA Cultural Festival (annual), Sports Week (each semester), Hackathons and tech fests, Job Fair (CDC-organized, 100+ companies)."
+    },
+    {
+      "topic": "student-life",
+      "title": "IQRA University Career Development Center (CDC) and Internships",
+      "content": "Career Development Center (CDC) at IQRA University: Services offered: Resume building workshops, Interview preparation sessions, Career counseling (individual sessions), Campus recruitment drives, Internship placement assistance, LinkedIn and personal branding guidance, Job fairs (bi-annual). Internship Requirements: Most BS programs require a 6-8 week mandatory internship in the final year. Students must submit an internship report and completion certificate. CDC helps connect students with internship opportunities at partner companies. Companies that regularly recruit from IQRA via CDC: Systems Limited, NetSol, 10Pearls, Arbisoft, VentureDive, TRG, IBM Pakistan, PTCL, Jazz, Unilever, P&G, Nestle, HBL, MCB, Meezan Bank, K-Electric, and 100+ other companies. CDC contact: Available at all major campuses. CDC hosts an annual Job Fair every year where 100+ companies participate."
+    },
+    {
+      "topic": "transport-hostel",
+      "title": "IQRA University Transport Service - Routes and Fees",
+      "content": "IQRA University operates a paid bus transport service from multiple areas of Karachi to all major campuses. Routes available from: Defence/DHA, Clifton, PECHS, Gulshan, Johar, Federal B Area, North Karachi, Orangi Town, Nazimabad, Liaquatabad, Korangi, Landhi, Malir, Scheme-33, Saddar, and more. Estimated transport fees per semester: Short routes (10-15 km): PKR 8,000-12,000. Medium routes (15-25 km): PKR 12,000-16,000. Long routes (25+ km): PKR 16,000-20,000. Exact routes and fares: Contact Transport Office at your campus or check the notice boards at semester start. Payment: Paid at Finance Department at start of semester. Semester pass issued. Routes are allocated on first-come, first-served basis. Seats are limited. Register early. Contact: (021) 111 264 264 and ask for Transport Department."
+    },
+    {
+      "topic": "transport-hostel",
+      "title": "IQRA University Hostel and Accommodation Information",
+      "content": "IQRA University does not operate official on-campus hostels. For outstation students, the university maintains a list of recommended private hostels and PG (Paying Guest) accommodations near each campus. Near Main Campus (Defence View): Private hostels and PGs available in Defence Housing Society and Phase 2 Extension. Near North Campus: Private hostels in North Karachi residential area (Sector 7B, 11B, 11C). Near Gulshan Campus: PGs available in Gulshan Block 7 and surrounding areas. Near M9 Campus: Accommodation in Scheme-33 and Malir areas. For Islamabad campuses: Private student hostels in Blue Area, Chak Shahzad, and nearby sectors. Student Affairs Office at each campus maintains a list of safe, vetted hostels. Contact Student Affairs to get the recommended hostel list. Monthly hostel rents range from PKR 8,000-20,000 depending on room type (single, shared) and meals included."
+    },
+    {
+      "topic": "university",
+      "title": "IQRA University Overview and Official Information",
+      "content": "IQRA University is one of Pakistan's leading private universities, ranked among the top universities in Pakistan. It was established in 2003 under the IQRA University Act by the Government of Sindh and is fully recognized by the Higher Education Commission (HEC) of Pakistan. The university has produced 50,000+ graduates since its founding. It offers 40+ programs across undergraduate, postgraduate, and doctoral levels. Phone: (021) 111 264 264. Email: info@iqra.edu.pk. Website: iqra.edu.pk. The university operates 8 campuses across Pakistan: Main Campus Karachi (Defence View), Gulshan Campus Karachi, North Campus Karachi, Airport Campus Karachi, M9 Campus Karachi, Hyderabad Campus, Islamabad Campus, and Chak Shahzad Campus Islamabad."
+    },
+    {
+      "topic": "university",
+      "title": "IQRA University History and Founding",
+      "content": "IQRA University was founded in 2003 and received its charter under the IQRA University Act of the Sindh Provincial Assembly. It started as a small institution in Karachi and has grown into a multi-campus university with presence in Karachi, Hyderabad, Islamabad, and beyond. The university is named after the Islamic principle of Iqra (Read/Seek Knowledge), reflecting its commitment to education. Over the years it has grown from a handful of programs to 40+ programs and from a single campus to 8 campuses. 50,000+ alumni have graduated from IQRA University and are working in leading local and multinational companies in Pakistan and abroad."
+    },
+    {
+      "topic": "university",
+      "title": "IQRA University Mission, Vision and Values",
+      "content": "Mission: IQRA University is committed to producing graduates who are knowledgeable, skilled, ethical, and capable of contributing positively to society and the economy. Vision: To become a world-class university recognized globally for research, innovation, and academic excellence. Core Values: Academic integrity, student-centered learning, innovation, inclusivity, and community service. Strategic Vision 2024-2029 focuses on five pillars: Internationalization, Research Excellence, Digital Transformation, Industry Linkages, and Sustainable Development. The university follows a student-first approach and aims to create future leaders and entrepreneurs."
+    },
+    {
+      "topic": "university",
+      "title": "IQRA University HEC Recognition and Accreditation",
+      "content": "IQRA University is fully recognized by the Higher Education Commission (HEC) of Pakistan. All IQRA degrees are HEC-recognized and valid for government jobs, higher education, and international applications. Specific program accreditations: Engineering programs are recognized by the Pakistan Engineering Council (PEC). Medical/Pharmacy programs are recognized by the Pakistan Medical and Dental Council (PMDC) and Pharmacy Council of Pakistan. Law programs are recognized by the Pakistan Bar Council (PBC). The university is regularly evaluated by the National Accreditation Council (NAC) and undergoes HEC quality audits. IQRA University is also a member of the Association of Commonwealth Universities (ACU)."
+    },
+    {
+      "topic": "university",
+      "title": "IQRA University Rankings and Achievements",
+      "content": "IQRA University is ranked among Pakistan's top universities. It consistently appears in HEC's recognized and high-quality university lists. Key achievements: 50,000+ graduates produced since 2003. 8 campuses across Pakistan. 40+ academic programs. Research publications in international indexed journals. Active IU ORIC (Office of Research, Innovation & Commercialization). International partnerships with universities in Turkey, China, UK, USA, and other countries. Annual ICRHE (International Conference on Revolutionizing Higher Education) organized by IQRA. The 23rd Convocation was held at PAF Museum Karachi celebrating the Class of 2024-25."
+    },
+    {
+      "topic": "university",
+      "title": "IQRA University Leadership and Governance",
+      "content": "IQRA University is governed by a Board of Governors and Senate. The Vice Chancellor heads the academic operations. Key administrative offices: Office of the Vice Chancellor, Office of the Registrar, Office of Research Innovation & Commercialization (ORIC), Directorate of Academics, Directorate of Finance, Directorate of Human Resources, Directorate of IT, International Office, and Student Affairs. The Registrar's Office handles academic records, degree verification, transcript issuance, notification verification, and academic policies. Students can contact the Registrar's Office for degree attestation, migration certificates, and official letters."
+    }
+  ]
+}
